@@ -21,12 +21,18 @@
 - [Architecture](Architecture)
 - [Optimization Log](Optimization-Log)
 - [Performance](Performance)
+- [Sound](Sound)
 - [Build Log](Build-Log)
 
-**Project**
+**Reference**
+- [Glossary](Glossary)
 - [Changelog](Changelog)
 - [Contributing](Contributing)
 - [Future Work](Future-Work)
+
+**About**
+- [Gallery](Gallery)
+- [Credits](Credits)
 
 ---
 
