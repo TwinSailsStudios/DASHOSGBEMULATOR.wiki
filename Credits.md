@@ -6,17 +6,17 @@ DASH OS wouldn't exist without these projects and the people behind them.
 
 ## Emulation Core
 
-**[peanut-gb](https://github.com/deltabeard/Peanut-GB)** by deltabeard
+**[peanut-gb](https://github.com/deltabeard/Peanut-GB)** by deltabeard.
 The single-header Game Boy DMG emulator that powers everything. MIT licensed, well-documented, and small enough to fit on a microcontroller. The entire emulation core — CPU, memory controller, LCD timing, and cartridge handling — comes from this library.
 
 ---
 
 ## Libraries
 
-**[TFT_eSPI](https://github.com/Bodmer/TFT_eSPI)** by Bodmer
+**[TFT_eSPI](https://github.com/Bodmer/TFT_eSPI)** by Bodmer.
 The display driver library for the ST7796 TFT. Handles all SPI communication with the display, including the single-burst `pushColors()` call that makes 60 FPS possible. Highly optimized and battle-tested across dozens of display controllers.
 
-**[Bluepad32](https://github.com/ricardoquesada/bluepad32)** by Ricardo Quesada
+**[Bluepad32](https://github.com/ricardoquesada/bluepad32)** by Ricardo Quesada.
 Bluetooth gamepad support for ESP32. Makes the 8BitDo Micro work as a wireless controller without any additional hardware. A surprisingly deep library that supports dozens of controllers across multiple Bluetooth protocols.
 
 ---
